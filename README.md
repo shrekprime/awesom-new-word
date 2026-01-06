@@ -1,0 +1,2 @@
+# awesom-new-word
+wwwwww
